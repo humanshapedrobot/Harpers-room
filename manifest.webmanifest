@@ -1,0 +1,15 @@
+{
+  "name": "Harper's Room",
+  "short_name": "Harper's Room",
+  "description": "A cozy unpacking game made for Harper.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#a6c6e0",
+  "theme_color": "#a6c6e0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
